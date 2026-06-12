@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Study Assistant — StudyHub</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💬</text></svg>" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="logo" href="index.html"><span class="mark">S</span> StudyHub</a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="chat.html">AI Assistant</a>
+      </nav>
+      <div class="spacer"></div>
+      <button class="btn sm" id="settingsBtn" onclick="CHAT_settings()">⚙️ API settings</button>
+      <button class="btn sm ghost" onclick="CHAT_clear()">🗑️ Clear</button>
+      <button class="icon-btn" id="themeBtn" onclick="CHAT_toggleTheme()" title="Toggle theme">🌙</button>
+    </div>
+  </header>
+
+  <div class="chat-main">
+    <div class="chat-scroll" id="chatScroll">
+      <div class="chat-msgs" id="chatMsgs"></div>
+    </div>
+    <div class="chat-input-bar">
+      <div class="chat-input-inner">
+        <div class="chip-row" id="chipRow"></div>
+        <div class="chat-input-box">
+          <textarea id="chatInput" rows="1" placeholder="Ask anything, or paste material to turn into a guide…"></textarea>
+          <button class="btn primary" id="sendBtn" onclick="CHAT_send()">Send ↑</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/markdown.js"></script>
+  <script src="js/content.js"></script>
+  <script src="content/oop.js"></script>
+  <script src="content/cloud.js"></script>
+  <script src="content/compbio.js"></script>
+  <script src="content/multimedia.js"></script>
+  <script src="content/softeng.js"></script>
+  <script src="js/chat.js"></script>
+</body>
+</html>

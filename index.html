@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StudyHub — Exam Study Guides</title>
+  <meta name="description" content="An all-in-one study hub: exam-focused guides, flashcards, quizzes, and an AI study assistant." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📚</text></svg>" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="logo" href="#/">
+        <span class="mark">S</span> StudyHub
+      </a>
+      <nav class="nav-links">
+        <a href="#/">Home</a>
+        <a href="#/search">Search</a>
+        <a href="chat.html">AI Assistant</a>
+      </nav>
+      <div class="spacer"></div>
+      <div class="searchbar">
+        <span>🔎</span>
+        <input id="topSearch" placeholder="Search…" aria-label="Search" />
+        <kbd>/</kbd>
+      </div>
+      <button class="icon-btn" id="themeBtn" onclick="SH_toggleTheme()" title="Toggle theme">🌙</button>
+    </div>
+  </header>
+
+  <main id="app"><!-- views render here --></main>
+
+  <footer class="foot">
+    <div class="wrap">StudyHub · built for finals · your progress is saved on this device.</div>
+  </footer>
+
+  <!-- engine -->
+  <script src="js/markdown.js"></script>
+  <script src="js/content.js"></script>
+  <!-- content (one file per subject; add more here to extend) -->
+  <script src="content/oop.js"></script>
+  <script src="content/cloud.js"></script>
+  <script src="content/compbio.js"></script>
+  <script src="content/multimedia.js"></script>
+  <script src="content/softeng.js"></script>
+  <!-- app last -->
+  <script src="js/app.js"></script>
+</body>
+</html>
